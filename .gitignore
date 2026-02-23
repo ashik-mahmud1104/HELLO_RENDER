@@ -1,0 +1,39 @@
+# add all the necessary files and folders to the .gitignore file
+# ignore the .venv folder
+.venv/
+# ignore the __pycache__ folder
+__pycache__/
+# ignore the .pytest_cache folder
+.pytest_cache/
+# ignore the .mypy_cache folder
+.mypy_cache/
+# ignore the .vscode folder
+.vscode/
+# ignore the .idea folder
+.idea/
+# ignore the .DS_Store file
+.DS_Store
+# ignore the .env file
+.env
+# ignore the .env.local file
+.env.local
+# ignore the .env.development file
+.env.development
+# ignore the .env.production file
+.env.production
+# ignore the .env.test file
+.env.test
+# ignore the .env.example file
+.env.example
+# ignore the .envrc file
+.envrc
+# ignore the .envrc.local file
+.envrc.local
+# ignore the .envrc.development file
+.envrc.development
+# ignore the .envrc.production file
+.envrc.production
+# ignore the .envrc.test file
+.envrc.test
+# ignore the .envrc.example file
+.envrc.example
